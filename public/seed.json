@@ -1,0 +1,62 @@
+{
+ "theme": "birthday",
+ "gender": "female",
+ "secret": "birthday",
+ "hint": "اللي بنقوله كل سنة 🎂",
+ "heroTitle": "happy birthday",
+ "name": "اسم حد يهمك",
+ "heroSub": "النهاردة يومك إنتِ",
+ "heroPhoto": "",
+ "birthDate": "2002-01-30",
+ "letterTitle": "كل سنة وإنتِ طيبة",
+ "letter": [
+  "النهاردة يوم مميز عشان فيه اتولد أحلى شخص في حياتي.",
+  "بتمنالك سنة مليانة فرح وأحلام بتتحقق.",
+  "ودايمًا أكون جنبك في كل لحظة حلوة."
+ ],
+ "cakeTitle": "اطفي الشموع",
+ "cakeHint": "دوسي على كل شمعة عشان تطفيها",
+ "wishLine": "يارب أمنيتك تتحقق 🎉",
+ "photosTitle": "ذكرياتنا",
+ "photos": [
+  {
+   "id": "p1",
+   "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA0MDAgNTAwJz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9J2EnIHgxPScwJyB5MT0nMCcgeDI9JzAnIHkyPScxJz48c3RvcCBvZmZzZXQ9JzAnIHN0b3AtY29sb3I9JyNmZmIzNmInLz48c3RvcCBvZmZzZXQ9JzEnIHN0b3AtY29sb3I9JyNmZjVkOGYnLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0nNDAwJyBoZWlnaHQ9JzUwMCcgZmlsbD0ndXJsKCNhKScvPjxjaXJjbGUgY3g9JzcwJyBjeT0nOTAnIHI9JzM0JyBmaWxsPScjZmZmJyBvcGFjaXR5PScuMTgnLz48Y2lyY2xlIGN4PSczMzAnIGN5PScxNDAnIHI9JzQ2JyBmaWxsPScjZmZmJyBvcGFjaXR5PScuMTQnLz48Y2lyY2xlIGN4PSczMDAnIGN5PSczODAnIHI9JzI4JyBmaWxsPScjZmZmJyBvcGFjaXR5PScuMTYnLz48ZyBmaWxsPScjZmZmJyBvcGFjaXR5PScuOSc+PHJlY3QgeD0nMTMwJyB5PSczMDAnIHdpZHRoPScxNDAnIGhlaWdodD0nNzAnIHJ4PScxMCcvPjxyZWN0IHg9JzE1MCcgeT0nMjUwJyB3aWR0aD0nMTAwJyBoZWlnaHQ9JzU1JyByeD0nMTAnLz48cmVjdCB4PScxOTYnIHk9JzIxNScgd2lkdGg9JzgnIGhlaWdodD0nMzYnIHJ4PSczJy8+PC9nPjxjaXJjbGUgY3g9JzIwMCcgY3k9JzIwNScgcj0nOScgZmlsbD0nI2ZmZDE2NicvPjwvc3ZnPg==",
+   "caption": "أول تورتة سوا",
+   "date": "٢٩ مايو ٢٠٢٤"
+  },
+  {
+   "id": "p2",
+   "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA0MDAgNTAwJz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9J2EnIHgxPScwJyB5MT0nMCcgeDI9JzAnIHkyPScxJz48c3RvcCBvZmZzZXQ9JzAnIHN0b3AtY29sb3I9JyM2YmQ2ZmYnLz48c3RvcCBvZmZzZXQ9JzEnIHN0b3AtY29sb3I9JyM3YjJmZjcnLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0nNDAwJyBoZWlnaHQ9JzUwMCcgZmlsbD0ndXJsKCNhKScvPjxjaXJjbGUgY3g9JzcwJyBjeT0nOTAnIHI9JzM0JyBmaWxsPScjZmZmJyBvcGFjaXR5PScuMTgnLz48Y2lyY2xlIGN4PSczMzAnIGN5PScxNDAnIHI9JzQ2JyBmaWxsPScjZmZmJyBvcGFjaXR5PScuMTQnLz48Y2lyY2xlIGN4PSczMDAnIGN5PSczODAnIHI9JzI4JyBmaWxsPScjZmZmJyBvcGFjaXR5PScuMTYnLz48cGF0aCBkPSdNMjAwIDE3MGwyMiA1MiA1NiA1LTQzIDM3IDE0IDU1LTQ5LTMwLTQ5IDMwIDE0LTU1LTQzLTM3IDU2LTV6JyBmaWxsPScjZmZmJyBvcGFjaXR5PScuOScvPjwvc3ZnPg==",
+   "caption": "يوم لا يتنسي",
+   "date": "١٠ أغسطس ٢٠٢٤"
+  },
+  {
+   "id": "p3",
+   "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA0MDAgNTAwJz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9J2EnIHgxPScwJyB5MT0nMCcgeDI9JzAnIHkyPScxJz48c3RvcCBvZmZzZXQ9JzAnIHN0b3AtY29sb3I9JyNmZmQxNjYnLz48c3RvcCBvZmZzZXQ9JzEnIHN0b3AtY29sb3I9JyNlZjQ3NmYnLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0nNDAwJyBoZWlnaHQ9JzUwMCcgZmlsbD0ndXJsKCNhKScvPjxjaXJjbGUgY3g9JzcwJyBjeT0nOTAnIHI9JzM0JyBmaWxsPScjZmZmJyBvcGFjaXR5PScuMTgnLz48Y2lyY2xlIGN4PSczMzAnIGN5PScxNDAnIHI9JzQ2JyBmaWxsPScjZmZmJyBvcGFjaXR5PScuMTQnLz48Y2lyY2xlIGN4PSczMDAnIGN5PSczODAnIHI9JzI4JyBmaWxsPScjZmZmJyBvcGFjaXR5PScuMTYnLz48cGF0aCBkPSdNMjAwIDMzMGMtNzAtNTAtOTAtOTAtNjAtMTIyIDIyLTIyIDUwLTEyIDYwIDEwIDEwLTIyIDM4LTMyIDYwLTEwIDMwIDMyIDEwIDcyLTYwIDEyMnonIGZpbGw9JyNmZmYnIG9wYWNpdHk9Jy45Jy8+PC9zdmc+",
+   "caption": "أحلى ضحكة",
+   "date": "٣ مارس ٢٠٢٥"
+  },
+  {
+   "id": "p4",
+   "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCA0MDAgNTAwJz48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9J2EnIHgxPScwJyB5MT0nMCcgeDI9JzAnIHkyPScxJz48c3RvcCBvZmZzZXQ9JzAnIHN0b3AtY29sb3I9JyM3ZWU4YjAnLz48c3RvcCBvZmZzZXQ9JzEnIHN0b3AtY29sb3I9JyMyYTlkOGYnLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cmVjdCB3aWR0aD0nNDAwJyBoZWlnaHQ9JzUwMCcgZmlsbD0ndXJsKCNhKScvPjxjaXJjbGUgY3g9JzcwJyBjeT0nOTAnIHI9JzM0JyBmaWxsPScjZmZmJyBvcGFjaXR5PScuMTgnLz48Y2lyY2xlIGN4PSczMzAnIGN5PScxNDAnIHI9JzQ2JyBmaWxsPScjZmZmJyBvcGFjaXR5PScuMTQnLz48Y2lyY2xlIGN4PSczMDAnIGN5PSczODAnIHI9JzI4JyBmaWxsPScjZmZmJyBvcGFjaXR5PScuMTYnLz48ZyBmaWxsPScjZmZmJyBvcGFjaXR5PScuOSc+PHJlY3QgeD0nMTMwJyB5PSczMDAnIHdpZHRoPScxNDAnIGhlaWdodD0nNzAnIHJ4PScxMCcvPjxyZWN0IHg9JzE1MCcgeT0nMjUwJyB3aWR0aD0nMTAwJyBoZWlnaHQ9JzU1JyByeD0nMTAnLz48cmVjdCB4PScxOTYnIHk9JzIxNScgd2lkdGg9JzgnIGhlaWdodD0nMzYnIHJ4PSczJy8+PC9nPjxjaXJjbGUgY3g9JzIwMCcgY3k9JzIwNScgcj0nOScgZmlsbD0nI2ZmZDE2NicvPjwvc3ZnPg==",
+   "caption": "فاكرة اليوم ده؟",
+   "date": "٢٢ يوليو ٢٠٢٥"
+  }
+ ],
+ "wishesTitle": "فرقعي البالونات",
+ "wishesSub": "كل بالونة جواها أمنية ليكِ",
+ "wishes": [
+  "كل سنة وإنتِ أحلى",
+  "يارب السنة دي تبقى أجمل سنة",
+  "ضحكتك تفضل منورة",
+  "تتحقق كل أحلامك",
+  "دايمًا جنبك",
+  "أجمل هدية إنك موجودة"
+ ],
+ "countTitle": "لحد عيد ميلادك الجاي",
+ "todayLine": "النهاردة عيد ميلادك 🎉",
+ "finalLine": "كل سنة وإنتِ أغلى حاجة عندي 🎂",
+ "replyEnabled": true,
+ "replyTitle": "اكتبيلي رد"
+}
